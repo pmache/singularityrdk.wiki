@@ -31,3 +31,7 @@ OK, don’t panic. Looks daunting, I know. Acquaint yourself with this little ge
 ### Backgrounding:
 
 Use & to run programs in the background. You can ^Z halt processes, then use bg n to background it.
+
+### Jobs
+
+If you try to reboot or shutdown while there are jobs, Singularity will freeze. Nice. For now, just remember to kill all your jobs by foregrounding them (jobs, fg n, ^C).
