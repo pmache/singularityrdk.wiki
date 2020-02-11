@@ -1,14 +1,14 @@
 ## What you will need:
 
-    Singularity RDK 2.0 ISO image for running prebuild image from VM or compatibile x86 system.
-    Singularity RDK 2.0 sources: if you wish to compile from source.
-    A machine: physical, or virtual.
+Singularity RDK 2.0 ISO image for running prebuild image from VM or compatibile x86 system.
+Singularity RDK 2.0 sources: if you wish to compile from source.
+A machine: physical, or virtual.
 
 ## Running Singularity
 
-    Download the ISO image.
-    Burn it to a CD, or save to a location mountable for your VM.
-    Boot the ISO.
+- Download the ISO image (soon)
+- Burn it to a CD, or save to a location mountable for your VM.
+- Boot the ISO.
 
 ### What the Hell is This, Min?
 
@@ -16,17 +16,17 @@ OK, don’t panic. Looks daunting, I know. Acquaint yourself with this little ge
 
 ### Some commands:
 
-    help: display all commands.
-    dir.
-    start.
-    ipconfig @show: display status of all NICs.
-    dns @show: display DNS settings.
-    seditor: an EDLIN-like editor.
-    sc @show: show status of all services.
-    tasklist: show list of all tasks.
-    jobs: show a list of all jobs.
-    fg n: foreground job number n. Use ^C to quit the job.
-    shutdown.
+    - help: display all commands.
+    - dir.
+    - start.
+    - ipconfig @show: display status of all NICs.
+    - dns @show: display DNS settings.
+    - seditor: an EDLIN-like editor.
+    - sc @show: show status of all services.
+    - tasklist: show list of all tasks.
+    - jobs: show a list of all jobs.
+    - fg n: foreground job number n. Use ^C to quit the job.
+    - shutdown.
 
 ### Backgrounding:
 
